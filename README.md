@@ -8,8 +8,8 @@
 Background in translational neuroscience and psychiatric multi-omics - spanning human clinical plasma proteomics, cellular & phosphoproteomics, and RNA-Seq/alternative splicing. Currently focused on **Risk-Based Quality Management (RBQM)** and **Central Statistical Monitoring** for CNS clinical trials in **R** and **Quarto**.
 
 #### Featured Work
-- **`cns-rbqm-central-monitoring-r`** *(in build — Release v1.0)*  
-  End-to-end R / `ggplot2` / `lme4` / `mmrm` / Quarto framework simulating a multi-site Phase 2/3 psychiatry trial (MADRS/YMRS). Implements site-level KRIs, study-level QTLs, 95%/99% funnel plots, rater-drift & *unexpected lack of variability* diagnostics, and an **ICH-GCP E6(R3) Annex 2** escalation log.
+- **[`cns-rbqm-central-monitoring-r`](https://github.com/klaudius-prominski/cns-rbqm-central-monitoring-r)** — *[Release v1.0.0](https://github.com/klaudius-prominski/cns-rbqm-central-monitoring-r/releases/tag/v1.0.0)*  
+  End-to-end R / `ggplot2` / `lme4` / `mmrm` / Quarto framework simulating a multi-site Phase III psychiatry trial (MADRS/YMRS). Implements site-level KRIs, study-level QTLs, 95%/99% funnel plots, rater-drift & *unexpected lack of variability* diagnostics, and an **ICH-GCP E6(R3) Annex 2** escalation log.
 
 #### Stack & Domain Scope
 - **Production:** R (`tidyverse`, `ggplot2`, `lme4`, `mmrm`, `renv`), Quarto, Python, Linux/Bash, Git
